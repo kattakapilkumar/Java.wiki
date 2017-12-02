@@ -14,12 +14,19 @@
      
          object(obj1) ->  --->> OOS.writeObject(obj1) or FOS  --->> -> any file format or network format.
 
-### __Deserialization _ : The process of reading state of an object from the file is called Deserialization.But strictly speaking it is the process of converting an object from either file supported form (or) network supported form into java supported form.
+### _Deserialization_: The process of reading state of an object from the file is called Deserialization.But strictly speaking it is the process of converting an object from either file supported form (or) network supported form into java supported form.
 
 
 1) By using "**ObjectInputStream**" and "**FileInputStream**" classes we can implement or achieve Deserialization.
 
       object(obj2)  <-  <<--- OIS.readObject(obj2) or FIS  <<---  <-- any file format or network format.
+
+**_Transient keyword (or) Modifier:_**  
+1)Transient modifier applicable only for variables,but not for methods and classes.
+2)At the time of serialization,if we don't want to save value of a particular variable to meet security constraints then we should declare that variable as transient.
+3)while performing serialization JVM ignores the value of original value of transient variable and save default value to the file.
+            Hence,transient means not to serialize.
+
 
 
 
