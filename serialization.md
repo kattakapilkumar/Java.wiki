@@ -38,9 +38,9 @@ int j=20                  |
 
 
 
-## order of object in serialization
-# 2)Object Graphs in serialization
-# 3)Customized Serialization
+### order of object in serialization
+## 2)Object Graphs in serialization
+## 3)Customized Serialization
 
 
 
