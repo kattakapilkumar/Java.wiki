@@ -27,8 +27,8 @@
 3)while performing serialization JVM ignores the value of original value of transient variable and save default value to the file.
             Hence,transient means not to serialize.
 
-Transient vs static:
-Final vs Transient:
+_**Transient vs static:**_
+_**Final vs Transient:**_
 -----------------------------------------------------------------------------------------    
    Declaration            |    output
 ------------------------------------------------------------------------------------
